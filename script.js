@@ -837,11 +837,11 @@ function openMysteryBox(boxNum) {
 const LETTER_SECTIONS = [
   {
     id: 'letter-headline-el',
-    text: "Happy birthday, my\nfavourite person! ❤️"
+    text: "Happy birthday, my\nfavourite baby boy NIKKU😘! ❤️"
   },
   {
     id: 'letter-p1-el',
-    text: "May this year bring you endless smiles and everything your heart wishes for. Thank you for making every day brighter just by being in it. 🥺💖"
+    text: "Dear NIKKU my baby boy first HAPPY BIRTHDAY DEAR i know ki mai abhi tumhare sath nhi baby prr bahut jaldi mai aapke pass houngi mera baccha mujhe nhi ptaa tumhara ye birthday kaisa gyaa aur tumne kitni masti prr bahut jaldi mai aaoungi fir ham dono ek sath khub saari masti karenge i wish ke birthday is saal aapki life mai bahut saari khusiyan laaye tum bahut khush raho i prey to good for your and your full faimly to batter HEALTH and WEALTH aur tum hamesha hee aise khush pyaare se cute aur bahut axe raho aur hnaa masi ko pareshan karna mat bhulna okay I LOVE MY BABY BOY ❤️. 🥺💖"
   },
   {
     id: 'letter-p2-el',
@@ -849,7 +849,7 @@ const LETTER_SECTIONS = [
   },
   {
     id: 'letter-closing-el',
-    text: "Happy birthday, my love. Always yours. 🫶🏻🎂"
+    text: "Happy birthday, my Boy . YOUR FAVORITE MADAM JI ANSHIKA. 🫶🏻🎂"
   }
 ];
 
