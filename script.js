@@ -76,7 +76,7 @@ function revealFromClouds() {
 }
 
 /* ─── MASCOT PASSCODE VERIFICATION (4 DIGITS) ─── */
-const TARGET_PASSCODE = "2005"; // 4-digit passcode
+const TARGET_PASSCODE = "1612"; // 4-digit passcode
 
 let enteredDigits = "";
 let autoSubmitTimer = null;
@@ -159,7 +159,7 @@ function submitBirthdayDate() {
   }
 
   if (enteredDigits === TARGET_PASSCODE) {
-    // Correct Passcode (2005) - Directly transition to the Surprise Question Screen
+    // Correct Passcode (1612) - Directly transition to the Surprise Question Screen
     if (lockIcon) lockIcon.textContent = "🔓";
     if (captionEl) captionEl.textContent = "🎉 Yay! Secret unlocked! 🎉";
     const danceGif = document.getElementById('dance-gif');
